@@ -1,0 +1,23 @@
+.menu__list {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.menu__link {
+    display: inline-block;
+    padding: 8px 14px;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    border-radius: var(--radius-pill);
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.menu__link:hover {
+    color: var(--color-text);
+}
+
+.menu__link_active {
+    color: var(--color-text);
+    background-color: rgba(255, 255, 255, 0.08);
+}
