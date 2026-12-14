@@ -1,0 +1,43 @@
+.card { 
+    display: grid; 
+    grid-template-rows: auto 1fr; 
+    background-color: var(--color-card); 
+    color: var(--color-text-dark); 
+    border-radius: var(--radius-md); 
+    overflow: hidden; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+.card:hover { 
+    transform: translateY(-5px) scale(1.02); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); 
+}
+.card__image-wrapper { 
+    overflow: hidden; 
+}
+.card__image { 
+    width: 100%; 
+    aspect-ratio: 16 / 9; 
+    object-fit: cover; 
+    transition: transform 0.3s ease; 
+}
+.card:hover .card__image { 
+    transform: scale(1.05); 
+}
+.card__content { 
+    display: grid; 
+    align-content: start; 
+    gap: var(--space-sm); 
+    padding: var(--space-lg);
+}
+.card__title { 
+    font-size: var(--font-size-md); 
+    font-weight: 700; 
+    line-height: var(--line-height-tight); 
+    margin: 0; 
+}
+.card__text { 
+    font-size: var(--font-size-sm); 
+    color: #555; 
+    line-height: 1.5; 
+    margin: 0; 
+}

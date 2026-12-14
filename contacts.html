@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH&KOCH — Контакты</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <button class="burger" id="burger-btn">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+            <nav class="menu" id="main-menu">
+                <ul class="menu__list">
+                    <li class="menu__item"><a class="menu__link" href="index.html">Главная</a></li>
+                    <li class="menu__item"><a class="menu__link" href="services.html">Услуги</a></li>
+                    <li class="menu__item"><a class="menu__link" href="masters.html">Мастера</a></li>
+                    <li class="menu__item"><a class="menu__link" href="reviews.html">Отзывы</a></li>
+                    <li class="menu__item"><a class="menu__link" href="about.html">О компании</a></li>
+                    <li class="menu__item"><a class="menu__link menu__link_active" href="contacts.html"
+                            aria-current="page">Контакты</a></li>
+                </ul>
+            </nav>
+            <a class="header__phone" href="tel:+79991254567">+7 (999) 123-45-67</a>
+            <a class="button button_primary" href="contacts.html">Записаться</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacts-hero">
+            <div class="contacts-hero__content">
+                <h1 class="contacts-hero__title">КОНТАКТЫ</h1>
+                <p class="contacts-hero__text">Мы всегда на связи. Задайте вопрос или запишитесь на обслуживание.</p>
+            </div>
+        </section>
+
+        <section class="contacts-body">
+            <div class="container">
+                <div class="contacts-info">
+                    <div class="contacts-info__details">
+                        <h2 class="contacts-info__title">Наши контакты</h2>
+                        <div class="contacts-info__group">
+                            <span class="contacts-info__label">Телефон</span>
+                            <a href="tel:+79991254567" class="contacts-info__value">+7 (999) 123-45-67</a>
+                        </div>
+                        <div class="contacts-info__group">
+                            <span class="contacts-info__label">Адрес</span>
+                            <span class="contacts-info__value">г. Москва, ул. Автомобильная, 1</span>
+                        </div>
+                        <div class="contacts-info__group">
+                            <span class="contacts-info__label">E-mail</span>
+                            <a href="mailto:info@techkoch.ru" class="contacts-info__value">info@techkoch.ru</a>
+                        </div>
+                    </div>
+                    <img src="img/map.png" alt="Карта" class="contacts-info__map">
+                </div>
+
+                <div class="contacts-form">
+                    <h2 class="contacts-form__title">Форма записи</h2>
+                    <form action="#" id="booking-form">
+                        <div class="contacts-form__grid">
+
+                            <div class="contacts-form__group">
+                                <label class="contacts-form__label" for="user-name">Имя</label>
+                                <input type="text" class="contacts-form__input" id="user-name" placeholder="Иван">
+                                <span class="error-message"></span>
+                            </div>
+
+                            <div class="contacts-form__group">
+                                <label class="contacts-form__label" for="user-phone">Телефон</label>
+                                <input type="tel" class="contacts-form__input" id="user-phone"
+                                    placeholder="+7 (999) 123-45-67">
+                                <span class="error-message"></span>
+                            </div>
+
+                            <div class="contacts-form__group">
+                                <label class="contacts-form__label" for="user-service">Услуга</label>
+                                <input type="text" class="contacts-form__input" id="user-service">
+                                <span class="error-message"></span>
+                            </div>
+
+                            <div class="contacts-form__group">
+                                <label class="contacts-form__label" for="user-master">Мастер</label>
+                                <input type="text" class="contacts-form__input" id="user-master">
+                                <span class="error-message"></span>
+                            </div>
+
+                            <div class="contacts-form__group">
+                                <label class="contacts-form__label" for="user-date">Дата</label>
+                                <input type="date" class="contacts-form__input" id="user-date">
+                                <span class="error-message"></span>
+                            </div>
+
+                            <div class="contacts-form__group">
+                                <label class="contacts-form__label" for="user-time">Время</label>
+                                <input type="time" class="contacts-form__input" id="user-time">
+                                <span class="error-message"></span>
+                            </div>
+
+                            <div class="contacts-form__group contacts-form__group_full">
+                                <label class="contacts-form__label" for="user-comment">Комментарий</label>
+                                <input type="text" class="contacts-form__input" id="user-comment">
+                                <span class="error-message"></span>
+                            </div>
+                        </div>
+                        <button type="submit" class="contacts-form__submit">Записаться</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <section class="footer__brand">
+                    <h2 class="footer__brand-title">TECH&KOCH</h2>
+                    <span class="footer__brand-text">Профессиональный автосервис для вашего автомобиля.</span>
+                </section>
+                <nav class="footer__nav">
+                    <h2 class="footer__nav-title">Навигация</h2>
+                    <ul class="footer__nav-list">
+                        <li class="footer__nav-item"><a class="footer__nav-link" href="index.html">Главная</a></li>
+                        <li class="footer__nav-item"><a class="footer__nav-link" href="services.html">Услуги</a></li>
+                        <li class="footer__nav-item"><a class="footer__nav-link" href="masters.html">Мастера</a></li>
+                        <li class="footer__nav-item"><a class="footer__nav-link" href="reviews.html">Отзывы</a></li>
+                        <li class="footer__nav-item"><a class="footer__nav-link" href="about.html">О компании</a></li>
+                        <li class="footer__nav-item"><a class="footer__nav-link" href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <section class="footer__contacts">
+                    <h2 class="footer__contacts-title">Контакты</h2>
+                    <address class="footer__contacts-list">
+                        <a class="footer__contacts-link" href="tel:+79991254567">+7 (999) 123-45-67</a>
+                        <address class="footer__contacts-text">г. Москва, ул. Автомобильная, 1</address>
+                        <time class="footer__contacts-text">Пн–Пт: 09:00–20:00</time>
+                        <time class="footer__contacts-text">Сб–Вс: 10:00–18:00</time>
+                    </address>
+                </section>
+            </div>
+            <div class="footer__bottom">
+                <span class="footer__copyright">© 2026 TECH&KOCH. Все права защищены.</span>
+                <a class="footer__privacy" href="privacy.html">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
